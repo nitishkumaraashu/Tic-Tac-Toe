@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Tic-Tac-Toe</h1>
+
+    <label class="mode">
+      Play with
+      <select id="mode">
+        <option value="friend">A friend</option>
+        <option value="computer">Computer</option>
+      </select>
+    </label>
+
+    <p class="status" id="status" role="status"></p>
+
+    <div class="board" id="board">
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+      <button class="cell"></button>
+    </div>
+
+    <p class="score">
+      <span>X: <b id="score-x">0</b></span>
+      <span>Draws: <b id="score-draw">0</b></span>
+      <span>O: <b id="score-o">0</b></span>
+    </p>
+
+    <button class="new-game" id="new-game">New game</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
